@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Welcome</title>
+
+    <style>
+
+        body{
+
+            margin:0;
+
+            display:flex;
+
+            justify-content:center;
+
+            align-items:center;
+
+            height:100vh;
+
+            background:#f4f4f4;
+
+            font-family:Arial,sans-serif;
+        }
+
+        .box{
+
+            background:white;
+
+            padding:50px;
+
+            border-radius:15px;
+
+            box-shadow:0 5px 20px rgba(0,0,0,0.3);
+
+            text-align:center;
+        }
+
+        h1{
+
+            color:#007BFF;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1 id="welcome"></h1>
+
+</div>
+
+<script>
+
+let firstName=localStorage.getItem("firstName");
+
+let lastName=localStorage.getItem("lastName");
+
+alert("Login Successful!");
+
+document.getElementById("welcome").innerHTML=
+
+"Welcome <br><br>"+firstName+" "+lastName+"<br><br>to the Website!";
+
+</script>
+
+</body>
+
+</html>
